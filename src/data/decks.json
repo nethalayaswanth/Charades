@@ -1,0 +1,38 @@
+[
+  {
+    "id": "d1",
+    "slug": "telugu-movies",
+    "title": "Telugu Movies",
+    "description": "Popular Telugu movies from different eras and genres.",
+    "artwork": "../assets/DeckImages/tollywood_movies.png",
+    "category": "movies",
+    "language": "te",
+    "access": "free",
+    "cardCount": 1881,
+    "tags": ["cinema", "tollywood"]
+  },
+  {
+    "id": "d2",
+    "slug": "telugu-actors",
+    "title": "Telugu Actors",
+    "description": "Guess the most famous actors in Tollywood.",
+    "artwork": "linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%)",
+    "category": "actors",
+    "language": "te",
+    "access": "free",
+    "cardCount": 85,
+    "tags": ["actors", "tollywood"]
+  },
+  {
+    "id": "d3",
+    "slug": "party-mix",
+    "title": "Party Mix",
+    "description": "A fun mix of movies, actors and characters.",
+    "artwork": "linear-gradient(135deg, #EC4899 0%, #BE185D 100%)",
+    "category": "mixed",
+    "language": "te",
+    "access": "free",
+    "cardCount": 200,
+    "tags": ["party", "mixed"]
+  }
+]

@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius: var(--radius);
+  --font-sans: "Nunito Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --shadow-sm: 0 1px 2px 0 var(--palette-shadow50);
+  --shadow-DEFAULT: 0 2px 4px 0 var(--palette-shadow100);
+  --shadow-md: 0 4px 6px -1px var(--palette-shadow150), 0 2px 4px -2px var(--palette-shadow100);
+  --shadow-lg: 0 10px 15px -3px var(--palette-shadow200), 0 4px 6px -4px var(--palette-shadow150);
+}
+
+@layer base {
+  :root {
+    --palette-shadow50: rgba(0, 0, 0, 0.04);
+    --palette-shadow100: rgba(0, 0, 0, 0.08);
+    --palette-shadow150: rgba(0, 0, 0, 0.12);
+    --palette-shadow200: rgba(0, 0, 0, 0.135);
+    --palette-shadow250: rgba(0, 0, 0, 0.18);
+    --palette-shadow300: rgba(0, 0, 0, 0.20);
+    --palette-shadow350: rgba(0, 0, 0, 0.28);
+    --palette-shadow600: rgba(0, 0, 0, 0.60);
+
+    --palette-grey0: #FFFFFF;
+    --palette-grey100: #F7F7F7;
+    --palette-grey200: #F2F2F2;
+    --palette-grey300: #EBEBEB;
+    --palette-grey400: #DDDDDD;
+    --palette-grey500: #C1C1C1;
+    --palette-grey600: #8C8C8C;
+    --palette-grey700: #6C6C6C;
+    --palette-grey800: #515151;
+    --palette-grey900: #3F3F3F;
+    --palette-grey1000: #222222;
+    --palette-grey1100: #000000; 
+
+    --background: var(--palette-grey100);
+    --foreground: var(--palette-grey1100);
+    --card: var(--palette-grey0);
+    --card-foreground: var(--palette-grey1100);
+    --popover: var(--palette-grey0);
+    --popover-foreground: var(--palette-grey1100);
+    --primary: #3B82F6;
+    --primary-foreground: #ffffff;
+    --secondary: var(--palette-grey200);
+    --secondary-foreground: var(--palette-grey1100);
+    --muted: var(--palette-grey200);
+    --muted-foreground: var(--palette-grey700);
+    --accent: #3B82F6;
+    --accent-foreground: #ffffff;
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    --border: var(--palette-grey300);
+    --input: var(--palette-grey200);
+    --ring: #3B82F6;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: var(--palette-grey1000);
+    --foreground: var(--palette-grey100);
+    --card: var(--palette-grey900);
+    --card-foreground: var(--palette-grey100);
+    --popover: var(--palette-grey900);
+    --popover-foreground: var(--palette-grey100);
+    --primary: #3B82F6;
+    --primary-foreground: #ffffff;
+    --secondary: var(--palette-grey800);
+    --secondary-foreground: var(--palette-grey100);
+    --muted: var(--palette-grey800);
+    --muted-foreground: var(--palette-grey500);
+    --accent: #3B82F6;
+    --accent-foreground: #ffffff;
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    --border: var(--palette-grey800);
+    --input: var(--palette-grey800);
+    --ring: #3B82F6;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    touch-action: pan-y;
+    overscroll-behavior-y: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
